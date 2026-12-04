@@ -38,7 +38,7 @@
 | [maxime-richard-portfolio](https://github.com/HugoDemont62/maxime-richard-portfolio) | projet portfolio maxime richard  | `JavaScript` | 0 | 23/04/2026 |
 | [Design-system](https://github.com/HugoDemont62/Design-system) | Design system with WC  | `HTML` | 0 | 22/04/2026 |
 
-> 🕐 Dernière mise à jour : 03/12/2026 à 07:06 UTC+1
+> 🕐 Dernière mise à jour : 04/12/2026 à 15:15 UTC+1
 <!-- PROJECTS-END -->
 
 ## 📊 GitHub Stats
